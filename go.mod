@@ -5,7 +5,7 @@ go 1.26.11
 tool honnef.co/go/tools/cmd/staticcheck
 
 require (
-	github.com/blacktop/go-macho v1.1.296
+	github.com/blacktop/go-macho v1.1.298
 	github.com/dustin/go-humanize v1.1.0
 	github.com/lunixbochs/struc v0.0.0-20241101090106-8d528fa2c543
 	github.com/sirupsen/logrus v1.10.2
